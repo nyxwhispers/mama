@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Mama ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1f1f2e, #0f0f14 70%);
+    color: #ddd;
+    overflow-x: hidden;
+}
+
+/* ✨ glowing background orbs */
+.glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #ff7a7a33;
+    filter: blur(120px);
+    border-radius: 50%;
+    animation: move 20s infinite alternate;
+}
+
+.glow:nth-child(1) { top: -100px; left: -100px; }
+.glow:nth-child(2) { bottom: -100px; right: -100px; background:#6c63ff33; }
+
+@keyframes move {
+    from { transform: translate(0,0); }
+    to { transform: translate(100px, 80px); }
+}
+
+/* floating particles */
+.floating span {
+    position: absolute;
+    color: rgba(255,255,255,0.06);
+    font-size: 12px;
+    animation: float 18s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 0.1; }
+    50% { transform: translateY(-30px); opacity: 0.25; }
+    100% { transform: translateY(0); opacity: 0.1; }
+}
+
+.center {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 330px;
+    text-align: center;
+    box-shadow: 0 0 50px rgba(0,0,0,0.6);
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(-50px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+input {
+    margin-top: 20px;
+    padding: 10px;
+    width: 80%;
+    border-radius: 10px;
+    border: none;
+    background: #222;
+    color: white;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #ff7a7a;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    transform: scale(1.05);
+}
+
+/* pages */
+#intro, #letter {
+    display: none;
+}
+
+#letter {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+    line-height: 2;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+
+p {
+    margin-bottom: 35px;
+    font-size: 16px;
+    color: #cfcfcf;
+}
+
+.end {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 20px;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+<div class="glow"></div>
+
+<div class="floating">
+<span style="top:10%;left:20%;">mama</span>
+<span style="top:70%;left:10%;">❤️</span>
+<span style="top:50%;left:80%;">dua</span>
+<span style="top:30%;left:60%;">home</span>
+<span style="top:80%;left:50%;">care</span>
+<span style="top:15%;left:75%;">love</span>
+</div>
+
+<!-- 🔐 LOGIN -->
+<div class="center" id="login">
+    <div class="box">
+        <h2>mama… ❤️</h2>
+        <p>you might know this password</p>
+        <input type="password" id="pass" placeholder="a memory...">
+        <br>
+        <button onclick="check()">open</button>
+    </div>
+</div>
+
+<!-- 💬 INTRO -->
+<div class="center" id="intro">
+    <div class="box">
+        <p>
+            i made this for you…  
+            not because of any special day…  
+            but just because I felt like you deserved to hear this  
+            <br><br>
+            so yeah… this is my turn.
+        </p>
+        <button onclick="showLetter()">wanna see?</button>
+    </div>
+</div>
+
+<!-- 💌 LETTER -->
+<div id="letter">
+
+<h2>for you, mama ❤️</h2>
+
+<p>
+mama… honestly I don’t think I’ve ever actually sat down and said everything I feel about you properly. Like we talk every day, we see each other every day, but still there are so many things I just never say. And it’s not because they’re not there… it’s just because I don’t always know how to put them into words.
+</p>
+
+<p>
+the older I’m getting, the more I’m starting to understand things. Pehle I never really noticed how much you actually do. It all just felt normal. But now I realize ke nothing about it is “just normal”. The way you handle everything, the way you manage the house, the way you take care of everyone without ever complaining properly… it’s honestly something I don’t think I could ever do.
+</p>
+
+<p>
+sometimes I think about how many times you must have been tired, stressed, or not feeling okay… but still you showed up like everything is fine, just so we don’t feel anything. And that’s something I don’t say enough, but I notice it now. I really do.
+</p>
+
+<p>
+I know I’m not the easiest person sometimes. Kabhi attitude hota hai, kabhi laziness, kabhi mood off hota hai… aur kabhi main bas chup rehta hoon. But even then, you’re always there. You don’t leave, you don’t give up, you just stay… and that means more than anything.
+</p>
+
+<p>
+you’re the one person jiske hone se sab stable lagta hai. Like no matter what happens outside, I know ke ghar aakar everything will feel okay again. And that feeling… that comfort… that’s because of you.
+</p>
+
+<p>
+I don’t say “thank you” enough. I don’t say “I appreciate you” enough. But that doesn’t mean I don’t feel it. It’s there… all the time. Just hidden in small things.
+</p>
+
+<p>
+and honestly… if I ever become even half as strong, patient, and caring as you are, I think I’ll be doing pretty well in life.
+</p>
+
+<p>
+I know life isn’t easy, and I know you go through your own things too… but I just hope that one day I can give you the same level of peace that you’ve given me my whole life.
+</p>
+
+<p>
+Allah ka sab se bada gift mere liye aap ho. And I mean that. Out of everything… you’re the one thing I would never trade for anything.
+</p>
+
+<p class="end">
+I love you mama ❤️  
+<br>
+always.
+</p>
+
+</div>
+
+<script>
+function check() {
+    let p = document.getElementById("pass").value;
+
+    if(p === "2752010") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("intro").style.display = "flex";
+    } else {
+        alert("try again ❤️");
+    }
+}
+
+function showLetter() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+}
+</script>
+
+</body>
+</html>
